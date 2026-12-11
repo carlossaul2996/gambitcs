@@ -22,6 +22,13 @@ module.exports = {
       success: '#187F3E',
       error: '#DC2626',
     },
+    corePlugins: { fontWeight: false },
+    fontFamily: {
+      normal: ['Inter-Regular'],
+      medium: ['Inter-Medium'],
+      semibold: ['Inter-SemiBold'],
+      bold: ['Inter-Bold'],
+    },
     extend: {
       // The radii from the design that Tailwind doesn't include (section 5).
       borderRadius: {
