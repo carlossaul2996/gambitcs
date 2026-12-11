@@ -22,7 +22,15 @@ module.exports = {
       success: '#187F3E',
       error: '#DC2626',
     },
-    extend: {},
+    extend: {
+      // The radii from the design that Tailwind doesn't include (section 5).
+      borderRadius: {
+        10: '10px',
+        14: '14px',
+        18: '18px',
+        22: '22px',
+      },
+    },
   },
   plugins: [],
 };
