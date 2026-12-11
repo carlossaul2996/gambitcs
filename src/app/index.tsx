@@ -1,3 +1,4 @@
+import { Calendar, ChartColumnIncreasing, House, Plus, Target } from '@/components/icons';
 import { Text, View } from 'react-native';
 
 export default function Index() {
@@ -13,6 +14,13 @@ export default function Index() {
       </View>
       <Text className="font-bold text-hero text-navy">$34.20</Text>
       <Text className="font-medium text-label text-gold-text">See all</Text>
+      <View className="flex-row gap-6">
+        <House size={24} className="text-navy" />
+        <Calendar size={24} className="text-secondary" />
+        <Plus size={24} className="text-gold-text" />
+        <ChartColumnIncreasing size={24} className="text-secondary" />
+        <Target size={24} className="text-secondary" />
+      </View>
     </View>
   );
 }
