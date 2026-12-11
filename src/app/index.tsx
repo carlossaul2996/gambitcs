@@ -1,9 +1,16 @@
+import { GambitLogo } from '@/components/GambitLogo';
 import { Calendar, ChartColumnIncreasing, House, Plus, Target } from '@/components/icons';
 import { Text, View } from 'react-native';
 
 export default function Index() {
   return (
     <View className="flex-1 justify-center gap-4 bg-white px-6">
+      <View className="flex-row items-center gap-6">
+        <GambitLogo size={36} className="text-navy" />
+        <View className="rounded-3xl bg-navy">
+          <GambitLogo size={96} className="text-gold" />
+        </View>
+      </View>
       <Text className="font-semibold text-title text-navy">Screen title</Text>
       <Text className="font-normal text-body text-secondary">
         Body text, used for subtitles and descriptions.
