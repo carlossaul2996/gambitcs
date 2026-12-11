@@ -1,0 +1,65 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: ['./src/**/*.{js,jsx,ts,tsx}'],
+  presets: [require('nativewind/preset')],
+  theme: {
+    // Only the Design spec colors exist (section 2), so nothing off-brand can sneak in.
+    colors: {
+      transparent: 'transparent',
+      current: 'currentColor',
+      white: '#FFFFFF',
+      navy: { DEFAULT: '#16233A', light: '#1E3356' },
+      gold: { DEFAULT: '#C9A15A', text: '#946B22', tag: '#8A631F', tint: '#F7F1E6' },
+      secondary: '#6B7280',
+      'on-surface': '#4B5563',
+      muted: '#9CA3AF',
+      social: '#374151',
+      border: { DEFAULT: '#E5E7EB', strong: '#D1D5DB' },
+      divider: '#F1F2F4',
+      surface: '#F3F4F6',
+      'input-bg': '#FAF9F9',
+      avatar: '#E7EAF0',
+      success: '#187F3E',
+      error: '#DC2626',
+    },
+    corePlugins: { fontWeight: false },
+    fontFamily: {
+      normal: ['Inter-Regular'],
+      medium: ['Inter-Medium'],
+      semibold: ['Inter-SemiBold'],
+      bold: ['Inter-Bold'],
+    },
+    extend: {
+      // The radii from the design that Tailwind doesn't include (section 5).
+      borderRadius: {
+        10: '10px',
+        14: '14px',
+        18: '18px',
+        22: '22px',
+      },
+
+      fontSize: {
+        hero: ['52px', { lineHeight: '52px', letterSpacing: '-2px' }],
+        'amount-input': ['40px', { lineHeight: '48px', letterSpacing: '-0.4px' }],
+        'widget-amount': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px' }],
+        'big-number': ['32px', { lineHeight: '40px', letterSpacing: '-0.32px' }],
+        'welcome-title': ['30px', { lineHeight: '45px', letterSpacing: '-0.5px' }],
+        'plan-stat': ['28px', { lineHeight: '36px', letterSpacing: '-0.28px' }],
+        'card-amount': ['26px', { lineHeight: '28.6px', letterSpacing: '-0.5px' }],
+        title: ['24px', { lineHeight: '32px' }],
+        'stat-value': ['22px', { lineHeight: '22px', letterSpacing: '-0.5px' }],
+        total: ['20px', { lineHeight: '28px', letterSpacing: '-0.2px' }],
+        'activity-stat': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px' }],
+        body: ['16px', { lineHeight: '24px' }],
+        button: ['16px', { lineHeight: '24px', letterSpacing: '-0.1px' }],
+        label: ['14px', { lineHeight: '20px' }],
+        small: ['13px', { lineHeight: '19.5px' }],
+        caption: ['12px', { lineHeight: '16px' }],
+        micro: ['11px', { lineHeight: '16.5px', letterSpacing: '0.66px' }],
+        tiny: ['10px', { lineHeight: '15px', letterSpacing: '0.7px' }],
+        'stat-label': ['9px', { lineHeight: '13.5px', letterSpacing: '0.5px' }],
+      },
+    },
+  },
+  plugins: [],
+};
